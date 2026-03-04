@@ -1,0 +1,46 @@
+.actorsContainer {
+  padding: 15px;
+}
+.actorsList {
+  list-style-type: none;
+  box-shadow: 1px 2px lightgrey;
+  margin-bottom: 15px;
+}
+.images {
+  height: 25%;
+  width: 25%;
+}
+
+@media (max-width: 526px) {
+  .actorsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .images {
+    height: 200px;
+    width: 200px;
+  }
+}
+@media (min-width: 527px) and (max-width: 728px) {
+  .actorsContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .images {
+    height: 200px;
+    width: 200px;
+  }
+}
+@media (min-width: 729px) {
+  .actorsContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .images {
+    height: 200px;
+    width: 200px;
+  }
+}
